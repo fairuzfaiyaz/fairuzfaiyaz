@@ -1,0 +1,388 @@
+{
+  "username": "fairuzfaiyaz",
+  "name": "FAIYAZ",
+  "fullName": "Fairuz Faiyaz",
+  "role": "Software engineer building embedded, ML and full-stack systems",
+  "location": "Dhaka, Bangladesh",
+  "photo": {
+    "file": "assets/photo.jpg",
+    "crop": {
+      "left": 46,
+      "top": 4,
+      "size": 70
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building PulseGuard, an ESP32 health monitor",
+      "date": "today"
+    },
+    {
+      "message": "learn: PHP and MySQL backends for web apps",
+      "date": "this week"
+    },
+    {
+      "message": "ship: HeartCare clinic management system",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "ship: CineMatch recommender, 13.5% lower MAE than baseline",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "ship: CIFAR-10 CNN on the GPU, 74.54% test accuracy",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "ship: TurfSync turf booking app on SQL Server",
+      "date": "Jan 2026"
+    },
+    {
+      "message": "ship: C++ queue and hospital simulations",
+      "date": "Aug 2025"
+    },
+    {
+      "message": "init: started B.Sc. in CSE at AIUB",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "C#",
+      "line": "brackets"
+    },
+    {
+      "name": "Java",
+      "line": "cup"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "WebGL",
+      "icon": "webgl"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "SQL Server",
+      "line": "database"
+    },
+    {
+      "name": ".NET",
+      "icon": "dotnet"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "streamlit"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "pytorch"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "pandas",
+      "icon": "pandas"
+    },
+    {
+      "name": "NumPy",
+      "icon": "numpy"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "jupyter"
+    },
+    {
+      "name": "CUDA",
+      "icon": "nvidia"
+    },
+    {
+      "name": "Arduino",
+      "icon": "arduino"
+    },
+    {
+      "name": "ESP32",
+      "icon": "espressif"
+    },
+    {
+      "name": "FreeRTOS",
+      "line": "chip"
+    },
+    {
+      "name": "Matplotlib",
+      "line": "chart"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "VS Code",
+      "line": "code"
+    },
+    {
+      "name": "Visual Studio",
+      "line": "window"
+    },
+    {
+      "name": "PowerShell",
+      "line": "terminal"
+    },
+    {
+      "name": "Markdown",
+      "icon": "markdown"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PulseGuard",
+      "url": "https://github.com/fairuzfaiyaz/PulseGuard",
+      "context": "AIUB · Embedded Systems · group project",
+      "description": "Single-board health monitor that checks its own signal quality before it trusts a reading.",
+      "highlights": [
+        "PPG + ECG + motion on one ESP32 with FreeRTOS",
+        "Decision-tree models for signal quality and rest",
+        "Live dashboard, 60 s health check and PDF reports"
+      ],
+      "metric": "3 sensors · 2 ML models",
+      "language": "Python",
+      "tags": [
+        "ESP32",
+        "FreeRTOS",
+        "Flask",
+        "scikit-learn"
+      ]
+    },
+    {
+      "name": "HeartCare",
+      "url": "https://github.com/fairuzfaiyaz/fall-26-27-heartcare-clinic-management-system",
+      "context": "AIUB · CSC 3215 Web Technologies",
+      "description": "Role-based clinic management prototype, from patient registration to billing.",
+      "highlights": [
+        "Admin, doctor, patient and lab technician portals",
+        "Appointments, prescriptions and lab test orders",
+        "Search, filters, charts and printable reports"
+      ],
+      "metric": "4 role portals",
+      "language": "JavaScript",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "TurfSync",
+      "url": "https://github.com/fairuzfaiyaz/TurfSyncTurfSchedulingSportsSystem",
+      "context": "AIUB · CSC 2210 Object Oriented Programming 2",
+      "description": "Desktop app that digitizes turf scheduling, booking and maintenance.",
+      "highlights": [
+        "Role-based access for admin, manager, staff, players",
+        "Night/weekend pricing, refunds and rescheduling",
+        "SQL Server database normalized to 2NF"
+      ],
+      "metric": "Layered OOP architecture",
+      "language": "C#",
+      "tags": [
+        ".NET",
+        "WinForms",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "GPU Image Classifier",
+      "url": "https://github.com/fairuzfaiyaz/gpu-image-classifier",
+      "context": "Deep learning · CIFAR-10",
+      "description": "Convolutional network that sorts 32×32 images into 10 classes, trained on the GPU.",
+      "highlights": [
+        "Trained with PyTorch + CUDA on a GTX 1650",
+        "50,000 training and 10,000 test images",
+        "Evaluated with scikit-learn metrics"
+      ],
+      "metric": "74.54% test accuracy",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "PyTorch",
+        "CUDA",
+        "CNN"
+      ]
+    },
+    {
+      "name": "CineMatch",
+      "url": "https://github.com/fairuzfaiyaz/movie-recommendation-system",
+      "context": "Machine learning · MovieLens 100K",
+      "description": "Movie recommender with popularity, content and collaborative filtering.",
+      "highlights": [
+        "Cosine similarity over genres and user ratings",
+        "100,000 ratings from 943 users on 1,682 movies",
+        "Streamlit app for interactive recommendations"
+      ],
+      "metric": "13.5% lower MAE than baseline",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "scikit-learn",
+        "pandas",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "Embassy Line Sim",
+      "url": "https://github.com/fairuzfaiyaz/Embassy-Consulate-Line-System",
+      "context": "C++ · Data structures",
+      "description": "Queue simulator for embassy visa processing with four service counters.",
+      "highlights": [
+        "Per-visa FIFO queues with typed tokens",
+        "Counters fall back to the longest waiting queue",
+        "Daily limits and an end-of-day report"
+      ],
+      "metric": "4 queues · 4 counters",
+      "language": "C++",
+      "tags": [
+        "C++17",
+        "Queues",
+        "Simulation"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@fairuzfaiyaz",
+      "url": "https://www.instagram.com/fairuzfaiyaz",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "fairuzfaiyaz",
+      "url": "https://github.com/fairuzfaiyaz",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/fairuzfaiyaz",
+      "url": "https://www.linkedin.com/in/fairuzfaiyaz/",
+      "line": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "fairuzfaiyaz2002",
+      "url": "mailto:fairuzfaiyaz2002@gmail.com",
+      "line": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F5F8FC",
+      "border": "#D6E1EE",
+      "text": "#0B1A2C",
+      "secondary": "#5B6C82",
+      "squares": [
+        "#E6EDF5",
+        "#BCD5F7",
+        "#78ABF2",
+        "#1F6FEB",
+        "#0B3F91"
+      ],
+      "photo": [
+        "#071F47",
+        "#0B3A85",
+        "#1A5BC4",
+        "#3A7FE8",
+        "#6FA3EF",
+        "#9CC0F4",
+        "#C4DAF8"
+      ]
+    },
+    "dark": {
+      "card": "#0B111C",
+      "border": "#1D2A3D",
+      "text": "#E8F0FA",
+      "secondary": "#8EA2BB",
+      "squares": [
+        "#141E2D",
+        "#10305E",
+        "#17509E",
+        "#1F6FEB",
+        "#64A8FF"
+      ],
+      "photo": [
+        "#16336A",
+        "#1C4486",
+        "#2459AE",
+        "#3172D6",
+        "#5593F0",
+        "#8AB8FF",
+        "#C9DFFF"
+      ]
+    }
+  },
+  "education": {
+    "university": "American International University-Bangladesh",
+    "short": "AIUB",
+    "degree": "B.Sc. in Computer Science and Engineering",
+    "department": "Department of CSE · Faculty of Science and Technology",
+    "start": 2023,
+    "location": "Dhaka, Bangladesh",
+    "courses": [
+      {
+        "course": "Embedded Systems",
+        "project": "PulseGuard"
+      },
+      {
+        "course": "CSC 3215 Web Technologies",
+        "project": "HeartCare"
+      },
+      {
+        "course": "CSC 2210 OOP 2",
+        "project": "TurfSync"
+      },
+      {
+        "course": "Data Structures",
+        "project": "C++ simulations"
+      }
+    ]
+  }
+}
