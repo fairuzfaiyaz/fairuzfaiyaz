@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. Stats: 520 commits, 34 prs, 12 issues, 40 stars, 16 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages: Python 40%, JavaScript 25%, C++ 18%, C# 10%, Other 7%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 265 commits, 45 prs, 3 issues, 7 stars, 16 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 51%, JavaScript 13%, HTML 11%, CSS 7%, Other 18%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 620 contributions in the last year. Current streak 1 days, longest streak 19 days (Jul 31 – Aug 18, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="305 contributions in the last year. Current streak 1 days, longest streak 6 days (Dec 25 – Dec 30, 2025)."></picture>
 </p>
 
 <p align="center">
