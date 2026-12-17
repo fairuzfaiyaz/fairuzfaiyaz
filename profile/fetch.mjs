@@ -33,6 +33,7 @@ async function gql(query, variables = {}) {
 const MAIN = `
 query($login: String!, $cursor: String) {
   user(login: $login) {
+    id
     login
     name
     createdAt
@@ -64,6 +65,30 @@ const YEAR = `
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) { totalCommitContributions restrictedContributionsCount }
+  }
+}`;
+
+// Recent commits (by this user, on the default branch of recently pushed repos) and pull requests.
+const RECENT = `
+query($login: String!, $author: ID!) {
+  user(login: $login) {
+    repositories(ownerAffiliations: [OWNER, COLLABORATOR], first: 8, orderBy: { field: PUSHED_AT, direction: DESC }) {
+      nodes {
+        name
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history(first: 5, author: { id: $author }) {
+                nodes { messageHeadline committedDate }
+              }
+            }
+          }
+        }
+      }
+    }
+    pullRequests(first: 5, orderBy: { field: CREATED_AT, direction: DESC }) {
+      nodes { title createdAt state repository { name } }
+    }
   }
 }`;
 
@@ -102,6 +127,18 @@ async function main() {
     }
   }
 
+  const recent = (await gql(RECENT, { login, author: user.id })).user;
+  const activity = [];
+  for (const repo of recent.repositories.nodes) {
+    for (const c of repo.defaultBranchRef?.target?.history?.nodes || []) {
+      activity.push({ type: 'commit', repo: repo.name, message: c.messageHeadline, date: c.committedDate });
+    }
+  }
+  for (const pr of recent.pullRequests.nodes) {
+    activity.push({ type: 'pr', repo: pr.repository.name, message: pr.title, date: pr.createdAt, state: pr.state });
+  }
+  activity.sort((a, b) => b.date.localeCompare(a.date));
+
   const cal = user.contributionsCollection.contributionCalendar;
   const days = cal.weeks.flatMap((w) =>
     w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount, level: LEVELS[d.contributionLevel] ?? 0 })),
@@ -120,6 +157,7 @@ async function main() {
     },
     calendar: { total: cal.totalContributions, days },
     languages: [...languages.values()].sort((a, b) => b.bytes - a.bytes),
+    activity: activity.slice(0, 6),
   };
 
   fs.mkdirSync(path.join(HERE, 'data'), { recursive: true });
