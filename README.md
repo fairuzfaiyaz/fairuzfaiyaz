@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 265 commits, 45 prs, 3 issues, 7 stars, 16 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 268 commits, 46 prs, 3 issues, 7 stars, 16 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 51%, JavaScript 13%, HTML 11%, CSS 7%, Other 18%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="305 contributions in the last year. Current streak 1 days, longest streak 6 days (Dec 25 – Dec 30, 2025)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="309 contributions in the last year. Current streak 1 days, longest streak 6 days (Dec 25 – Dec 30, 2025)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Sample data. Recent activity: commit in example-repo: Sample commit message (Dec 17, 2026); pull request in example-repo: Sample pull request (Dec 17, 2026); commit in another-repo: Sample commit message (Dec 17, 2026); commit in another-repo: Sample commit message (Dec 17, 2026); pull request in third-repo: Sample pull request (Dec 17, 2026); commit in third-repo: Sample commit message (Dec 17, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in fairuzfaiyaz: Merge pull request #7 from fairuzfaiyaz/new-portfolio (Dec 17, 2026); pull request in fairuzfaiyaz: Add SVG representation for recent activity card with animations and s… (Dec 17, 2026); commit in fairuzfaiyaz: Add new R script for project analysis (Dec 17, 2026); commit in fairuzfaiyaz: Add SVG representation for recent activity card with animations and s… (Dec 17, 2026); commit in fairuzfaiyaz: Merge pull request #6 from fairuzfaiyaz/new-portfolio (Dec 17, 2026); pull request in fairuzfaiyaz: Refactor code structure for improved readability and maintainability (Dec 17, 2026)"></picture>
 </p>
 
 <p align="center">
