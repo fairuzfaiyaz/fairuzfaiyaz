@@ -69,6 +69,14 @@ function sampleData() {
       { name: 'C#', bytes: 10 },
       { name: 'Java', bytes: 7 },
     ],
+    activity: [
+      { type: 'commit', repo: 'example-repo', message: 'Sample commit message', date: isoDay(end) },
+      { type: 'pr', repo: 'example-repo', message: 'Sample pull request', date: isoDay(end), state: 'MERGED' },
+      { type: 'commit', repo: 'another-repo', message: 'Sample commit message', date: isoDay(end) },
+      { type: 'commit', repo: 'another-repo', message: 'Sample commit message', date: isoDay(end) },
+      { type: 'pr', repo: 'third-repo', message: 'Sample pull request', date: isoDay(end), state: 'OPEN' },
+      { type: 'commit', repo: 'third-repo', message: 'Sample commit message', date: isoDay(end) },
+    ],
   };
 }
 
@@ -335,7 +343,7 @@ async function photoGrid() {
 }
 
 async function headerCard(theme, mode, cells) {
-  const c = new Card(`header-${mode}.svg`, FULL, 420, theme, `${config.fullName}: ${config.role}. ${config.location}.`);
+  const c = new Card(`header-${mode}.svg`, FULL, 420, theme, `${config.fullName}: ${config.role}. ${config.location}.${config.status ? ` ${config.status}.` : ''}`);
   // Photo: 40x40 squares.
   const px = 44, py = 38, cell = 8.6, sq = 7.2;
   const g = [];
@@ -399,7 +407,13 @@ async function headerCard(theme, mode, cells) {
   const tx = gx;
   const ed = config.education;
   c.add(`<g class="${c.anim('rise', 2.2)}">${c.text(tx, 282, truncate(config.role, 62), { size: 21, weight: 700 })}</g>`);
-  if (ed) c.add(`<g class="${c.anim('rise', 2.35)}">${logo({ line: 'cap' }, tx - 2, 298, 22, theme)}${c.text(tx + 30, 316, `${ed.degree.replace('Computer Science and Engineering', 'CSE')} · ${ed.short} · ${ed.start}–present`, { size: 18 })}</g>`);
+  if (ed) c.add(`<g class="${c.anim('rise', 2.35)}">${logo({ line: 'cap' }, tx - 2, 298, 22, theme)}${c.text(tx + 30, 316, `${ed.degree.replace('Computer Science and Engineering', 'CSE')} · ${ed.short} · ${ed.start}–${ed.end || 'present'}`, { size: 18 })}</g>`);
+  // "Open to" badge, bottom right, with a pulsing dot.
+  if (config.status) {
+    const w = textWidth(config.status, 17) + 52;
+    const bx = 1240 - w;
+    c.add(`<g class="${c.anim('pop', 2.9)}"><rect x="${r2(bx)}" y="358" width="${r2(w)}" height="34" rx="8" fill="${theme.squares[1]}" stroke="${theme.accent}" stroke-width="1.5"/><rect ${c.loop('pulse')} x="${r2(bx + 16)}" y="370" width="10" height="10" rx="2.5" fill="${theme.accent}"/>${c.text(bx + 36, 381, config.status, { size: 17, weight: 700, fill: theme.text })}</g>`);
+  }
   c.add(`<g class="${c.anim('rise', 2.5)}">${logo({ line: 'pin' }, tx - 2, 331, 22, theme)}${c.text(tx + 30, 349, config.location, { size: 18, fill: theme.secondary })}</g>`);
   c.add(`<g class="${c.anim('rise', 2.65)}">${logo({ icon: 'github' }, tx - 1, 365, 20, theme)}${c.text(tx + 30, 382, `github.com/${config.username}`, { size: 18, fill: theme.accent })}<rect ${c.loop('blink')} x="${r2(tx + 30 + textWidth(`github.com/${config.username}`, 18) + 4)}" y="368" width="10" height="18" fill="${theme.accent}"/></g>`);
   return c;
@@ -618,6 +632,39 @@ function streakCard(theme, mode, data) {
   return c;
 }
 
+function activityCard(theme, mode, data) {
+  const items = (data.activity || []).slice(0, 6);
+  if (!items.length) return null;
+  const rowH = 46, top = 104;
+  const h = top + rowH * (items.length - 1) + 50;
+  const c = new Card(
+    `activity-${mode}.svg`, FULL, h, theme,
+    `${data.sample ? 'Sample data. ' : ''}Recent activity: ${items.map((a) => `${a.type === 'pr' ? 'pull request' : 'commit'} in ${a.repo}: ${a.message} (${fmtDate(a.date.slice(0, 10))})`).join('; ')}`,
+  );
+  c.add(c.heading(40, 52, 'RECENT ACTIVITY'));
+  c.add(`<g class="${c.anim('fade', 0.1)}">${c.text(300, 52, '$ git log --all --author=me', { size: 18, fill: theme.secondary })}<rect ${c.loop('blink', 0.5)} x="${300 + textWidth('$ git log --all --author=me', 18) + 6}" y="37" width="10" height="18" fill="${theme.accent}"/></g>`);
+  if (data.sample) c.add(c.sampleBadge());
+  const STATE = { MERGED: 'merged', OPEN: 'open', CLOSED: 'closed' };
+  const repoCol = Math.max(...items.map((a) => truncate(a.repo, 24).length));
+  items.forEach((a, i) => {
+    const y = top + i * rowH;
+    const d = 0.3 + i * 0.3;
+    const isPr = a.type === 'pr';
+    const kind = isPr ? `PR ${STATE[a.state] || ''}`.trim() : 'commit';
+    const kw = textWidth('PR merged', 14) + 20;
+    // Row background slides in, the type badge pops, the text rises.
+    c.add(`<rect class="${c.anim('fade', d)}" x="32" y="${y - 28}" width="${FULL - 64}" height="40" rx="8" fill="${i % 2 ? 'none' : theme.squares[0]}"/>`);
+    c.add(`<g class="${c.anim('pop', d + 0.05)}"><rect x="48" y="${y - 20}" width="${r2(kw)}" height="24" rx="5" fill="${isPr ? theme.accent : theme.squares[1]}"/>${c.text(48 + kw / 2, y - 3, kind, { size: 14, weight: 700, anchor: 'middle', fill: isPr ? theme.card : theme.text })}</g>`);
+    const rx = 48 + kw + 18;
+    const repo = truncate(a.repo, 24);
+    const dateStr = fmtDate(a.date.slice(0, 10));
+    const msgX = rx + (repoCol + 2) * CHAR * 17;
+    const room = Math.floor((1230 - textWidth(dateStr, 16) - 24 - msgX) / (CHAR * 17));
+    c.add(`<g class="${c.anim('rise', d + 0.12)}">${c.text(rx, y, repo, { size: 17, weight: 700, fill: theme.accent })}${c.text(msgX, y, truncate(a.message, room), { size: 17 })}${c.text(1230, y, dateStr, { size: 16, fill: theme.secondary, anchor: 'end' })}</g>`);
+  });
+  return c;
+}
+
 function projectsHeadingCard(theme, mode) {
   const c = new Card(`projects-${mode}.svg`, FULL, 110, theme, `Projects: ${config.projects.map((p) => p.name).join(', ')}`);
   c.add(c.heading(40, 64, 'PROJECTS'));
@@ -682,14 +729,14 @@ function projectCard(theme, mode, p, idx) {
 
 function educationCard(theme, mode) {
   const ed = config.education;
-  const c = new Card(`education-${mode}.svg`, FULL, 330, theme, `Education: ${ed.degree}, ${ed.university}, ${ed.start} to present. Course projects: ${ed.courses.map((k) => `${k.project} (${k.course})`).join(', ')}.`);
+  const c = new Card(`education-${mode}.svg`, FULL, 330, theme, `Education: ${ed.degree}, ${ed.university}, ${ed.start} to ${ed.end ? `${ed.end} (expected)` : 'present'}. Course projects: ${ed.courses.map((k) => `${k.project} (${k.course})`).join(', ')}.`);
   c.add(c.heading(40, 52, 'EDUCATION'));
   c.add(`<g class="${c.anim('fade', 0.1)}">${c.text(208, 52, '$ cat education.md', { size: 18, fill: theme.secondary })}</g>`);
   c.add(`<g class="${c.anim('pop', 0.2)}"><rect x="40" y="80" width="56" height="56" rx="12" fill="${theme.squares[1]}"/>${logo({ line: 'cap' }, 52, 92, 32, theme)}</g>`);
   c.add(`<g class="${c.anim('rise', 0.3)}">${c.text(116, 106, ed.university, { size: 24, weight: 700 })}</g>`);
   c.add(`<g class="${c.anim('rise', 0.45)}">${c.text(116, 136, ed.degree, { size: 19, fill: theme.accent })}</g>`);
   c.add(`<g class="${c.anim('rise', 0.6)}">${c.text(116, 164, ed.department, { size: 16, fill: theme.secondary })}</g>`);
-  c.add(`<g class="${c.anim('rise', 0.75)}">${c.text(116, 190, `${ed.start} – present · ${ed.location}`, { size: 16, fill: theme.secondary })}</g>`);
+  c.add(`<g class="${c.anim('rise', 0.75)}">${c.text(116, 190, `${ed.start} – ${ed.end ? `${ed.end} (expected)` : 'present'} · ${ed.location}`, { size: 16, fill: theme.secondary })}</g>`);
 
   // Course projects on the right.
   const rx = 850;
@@ -703,21 +750,25 @@ function educationCard(theme, mode) {
   // One square per month since the start year, lighting up to this month.
   const now = new Date();
   const months = (now.getUTCFullYear() - ed.start) * 12 + now.getUTCMonth() + 1;
-  const total = Math.max(months, 12);
+  const total = Math.max(months, 12, ed.end ? (ed.end - ed.start + 1) * 12 : 0);
   const gap = 5, sq = Math.min(20, (1200 - (total - 1) * gap) / total);
   const ty = 246;
   const parts = [];
   for (let m = 0; m < total; m++) {
     const x = 40 + m * (sq + gap);
     const isNow = m === months - 1;
-    const level = isNow ? 4 : 1 + Math.min(2, Math.floor((m / total) * 3));
+    const level = isNow ? 4 : 1 + Math.min(2, Math.floor((m / months) * 3));
     parts.push(`<rect x="${r2(x)}" y="${ty}" width="${r2(sq)}" height="${r2(sq)}" rx="4" fill="${theme.squares[0]}"/>`);
     const fill = `<rect x="${r2(x)}" y="${ty}" width="${r2(sq)}" height="${r2(sq)}" rx="4" fill="${theme.squares[level]}"/>`;
-    parts.push(`<g class="${c.anim('pop', 1.0 + m * Math.min(0.04, 2 / total))}">${isNow ? `<g ${c.loop('pulse')}>${fill}</g>` : fill}</g>`);
+    if (m < months) parts.push(`<g class="${c.anim('pop', 1.0 + m * Math.min(0.04, 2 / months))}">${isNow ? `<g ${c.loop('pulse')}>${fill}</g>` : fill}</g>`);
     if (m % 12 === 0) parts.push(`<g class="${c.anim('fade', 1.0 + m * 0.03)}">${c.text(x, ty + sq + 26, String(ed.start + m / 12), { size: 15, fill: theme.secondary })}</g>`);
   }
   const nowX = 40 + (months - 1) * (sq + gap) + sq / 2;
   parts.push(`<g class="${c.anim('rise', 3.0)}">${c.text(Math.min(nowX, 1220), ty - 12, 'now', { size: 15, weight: 700, fill: theme.accent, anchor: 'middle' })}</g>`);
+  if (ed.end) {
+    const ex = 40 + (total - 1) * (sq + gap) + sq;
+    parts.push(`<g class="${c.anim('fade', 3.2)}">${c.text(ex, ty + sq + 26, 'graduation', { size: 15, weight: 700, fill: theme.secondary, anchor: 'end' })}</g>`);
+  }
   c.add(parts.join(''));
   return c;
 }
@@ -777,12 +828,13 @@ async function main() {
       statsCard(theme, mode, data),
       languageCard(theme, mode, data),
       streakCard(theme, mode, data),
+      activityCard(theme, mode, data),
       projectsHeadingCard(theme, mode),
       ...config.projects.map((p, i) => projectCard(theme, mode, p, i)),
       ...config.links.map((l) => linkCard(theme, mode, l)),
       footerCard(theme, mode),
     ];
-    for (const card of cards) {
+    for (const card of cards.filter(Boolean)) {
       fs.writeFileSync(path.join(CARDS, card.file), await card.toSVG());
       alts[card.file.replace(`-${mode}.svg`, '')] = card.title;
     }
@@ -815,6 +867,10 @@ ${config.education ? `<p align="center">
   ${pic('streak', '100%', P('streak'))}
 </p>
 
+${P('activity') ? `<p align="center">
+  ${pic('activity', '100%', P('activity'))}
+</p>
+` : ''}
 <p align="center">
   ${pic('projects', '100%', P('projects'))}
 </p>
