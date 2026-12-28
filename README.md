@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 275 commits, 46 prs, 3 issues, 7 stars, 16 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 57%, JavaScript 11%, HTML 10%, CSS 6%, Other 16%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 301 commits, 61 prs, 3 issues, 7 stars, 18 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 58%, JavaScript 11%, HTML 9%, CSS 6%, Other 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="330 contributions in the last year. Current streak 3 days, longest streak 5 days (Nov 18 – Nov 22, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="317 contributions in the last year. Current streak 5 days, longest streak 5 days (Nov 18 – Nov 22, 2026)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in PulseGuard: Add initial debug log for crashpad client connection error (Dec 18, 2026); commit in PulseGuard: Update README, dataset protocol, and results documentation; add proje… (Dec 18, 2026); commit in PulseGuard: Update model files and refine resource usage metrics in CSV (Dec 18, 2026); commit in PulseGuard: Update Python version in Jupyter notebook metadata to 3.14.6 (Dec 18, 2026); commit in PulseGuard: Implement structure for code changes with placeholders for future upd… (Dec 18, 2026); commit in fairuzfaiyaz: Merge pull request #7 from fairuzfaiyaz/new-portfolio (Dec 17, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in brain-bleed-detection-ct: Add results of the 1,000-patient training run (Dec 28, 2026); commit in bone-age: Add the outside test result, exact training hours and two new charts … (Dec 28, 2026); pull request in bone-age: Add the outside test result and exact training hours (Dec 28, 2026); commit in bone-age: Merge branch 'main' of github.com:fairuzfaiyaz/bone-age (Dec 28, 2026); commit in bone-age: Add training results (Dec 28, 2026); commit in bone-age: Rewrite the README with pictures and add the full documentation (#14) (Dec 28, 2026)"></picture>
 </p>
 
 <p align="center">
