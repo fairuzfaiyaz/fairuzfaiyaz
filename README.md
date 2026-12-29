@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 301 commits, 61 prs, 3 issues, 7 stars, 18 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 58%, JavaScript 11%, HTML 9%, CSS 6%, Other 16%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 318 commits, 70 prs, 3 issues, 7 stars, 19 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 58%, JavaScript 10%, HTML 9%, CSS 6%, Other 17%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="317 contributions in the last year. Current streak 5 days, longest streak 5 days (Nov 18 – Nov 22, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="351 contributions in the last year. Current streak 6 days, longest streak 6 days (Dec 24 – Dec 29, 2026)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in brain-bleed-detection-ct: Add results of the 1,000-patient training run (Dec 28, 2026); commit in bone-age: Add the outside test result, exact training hours and two new charts … (Dec 28, 2026); pull request in bone-age: Add the outside test result and exact training hours (Dec 28, 2026); commit in bone-age: Merge branch 'main' of github.com:fairuzfaiyaz/bone-age (Dec 28, 2026); commit in bone-age: Add training results (Dec 28, 2026); commit in bone-age: Rewrite the README with pictures and add the full documentation (#14) (Dec 28, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in echo-ejection-fraction: Add MIT license (Dec 28, 2026); pull request in echo-ejection-fraction: Add MIT license (Dec 28, 2026); commit in bone-age: Add the MIT license (#16) (Dec 28, 2026); pull request in bone-age: Add the MIT license (Dec 28, 2026); commit in brain-bleed-detection-ct: Add MIT license (Dec 28, 2026); commit in brain-bleed-detection-ct: Add results of the 4,000-patient training run (Dec 28, 2026)"></picture>
 </p>
 
 <p align="center">
