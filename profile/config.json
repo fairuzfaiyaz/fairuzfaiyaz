@@ -2,7 +2,7 @@
   "username": "fairuzfaiyaz",
   "name": "FAIYAZ",
   "fullName": "Fairuz Faiyaz",
-  "role": "Software engineer building embedded, ML and full-stack systems",
+  "role": "Software engineer building ML, embedded and full-stack systems",
   "location": "Dhaka, Bangladesh",
   "photo": {
     "file": "assets/photo.jpg",
@@ -14,12 +14,20 @@
   },
   "about": [
     {
-      "message": "feat: building PulseGuard, an ESP32 health monitor",
-      "date": "today"
+      "message": "ship: brain bleed detection on head CT, AUC 0.973",
+      "date": "Dec 2026"
     },
     {
-      "message": "learn: PHP and MySQL backends for web apps",
-      "date": "this week"
+      "message": "ship: heart ejection fraction from echo videos, 5.02 error",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "ship: bone age from hand X-rays, 6.30-month error",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "feat: PulseGuard, an ESP32 health monitor with ML",
+      "date": "Dec 2026"
     },
     {
       "message": "ship: HeartCare clinic management system",
@@ -36,10 +44,6 @@
     {
       "message": "ship: TurfSync turf booking app on SQL Server",
       "date": "Jan 2026"
-    },
-    {
-      "message": "ship: C++ queue and hospital simulations",
-      "date": "Aug 2025"
     },
     {
       "message": "init: started B.Sc. in CSE at AIUB",
@@ -172,8 +176,8 @@
       "line": "terminal"
     },
     {
-      "name": "Markdown",
-      "icon": "markdown"
+      "name": "Kaggle",
+      "icon": "kaggle"
     }
   ],
   "projects": [
@@ -194,6 +198,96 @@
         "FreeRTOS",
         "Flask",
         "scikit-learn"
+      ]
+    },
+    {
+      "name": "Brain Bleed Detection",
+      "url": "https://github.com/fairuzfaiyaz/brain-bleed-detection-ct",
+      "context": "Deep learning · Medical imaging · head CT",
+      "description": "Multi-label detection of brain bleeds and their five subtypes on head CT slices.",
+      "highlights": [
+        "Pretrained ResNet-50 fine-tuned in PyTorch",
+        "Trained on 134,988 slices from 3,400 patients",
+        "Grad-CAM heatmaps and a local demo app"
+      ],
+      "metric": "AUC 0.973 for any bleed",
+      "language": "Python",
+      "tags": [
+        "PyTorch",
+        "ResNet-50",
+        "Grad-CAM"
+      ]
+    },
+    {
+      "name": "Echo Ejection Fraction",
+      "url": "https://github.com/fairuzfaiyaz/echo-ejection-fraction",
+      "context": "Deep learning · Heart ultrasound video",
+      "description": "Estimates how strongly the heart pumps straight from echocardiogram videos.",
+      "highlights": [
+        "R(2+1)D-18 video network on 32-frame clips",
+        "Trained 15 epochs on one 4 GB GTX 1650",
+        "Local demo app with heatmaps, no uploads"
+      ],
+      "metric": "5.02 EF points average error",
+      "language": "Python",
+      "tags": [
+        "PyTorch",
+        "Video CNN",
+        "EchoNet"
+      ]
+    },
+    {
+      "name": "Bone Age",
+      "url": "https://github.com/fairuzfaiyaz/bone-age",
+      "context": "Deep learning · Pediatric hand X-rays",
+      "description": "Estimates a child's bone age from a hand X-ray and tests which choices matter.",
+      "highlights": [
+        "Six models compared: image size, sex, contrast",
+        "Tested on 1,425 unseen RSNA X-rays",
+        "Heatmaps show it reads the knuckles and wrist"
+      ],
+      "metric": "6.30 months average error",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "PyTorch",
+        "CNN",
+        "RSNA"
+      ]
+    },
+    {
+      "name": "CineMatch",
+      "url": "https://github.com/fairuzfaiyaz/movie-recommendation-system",
+      "context": "Machine learning · MovieLens 100K",
+      "description": "Movie recommender with popularity, content and collaborative filtering.",
+      "highlights": [
+        "Cosine similarity over genres and user ratings",
+        "100,000 ratings from 943 users on 1,682 movies",
+        "Streamlit app for interactive recommendations"
+      ],
+      "metric": "13.5% lower MAE than baseline",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "scikit-learn",
+        "pandas",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "GPU Image Classifier",
+      "url": "https://github.com/fairuzfaiyaz/gpu-image-classifier",
+      "context": "Deep learning · CIFAR-10",
+      "description": "Convolutional network that sorts 32×32 images into 10 classes, trained on the GPU.",
+      "highlights": [
+        "Trained with PyTorch + CUDA on a GTX 1650",
+        "50,000 training and 10,000 test images",
+        "Evaluated with scikit-learn metrics"
+      ],
+      "metric": "74.54% test accuracy",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "PyTorch",
+        "CUDA",
+        "CNN"
       ]
     },
     {
@@ -231,68 +325,14 @@
         "WinForms",
         "SQL Server"
       ]
-    },
-    {
-      "name": "GPU Image Classifier",
-      "url": "https://github.com/fairuzfaiyaz/gpu-image-classifier",
-      "context": "Deep learning · CIFAR-10",
-      "description": "Convolutional network that sorts 32×32 images into 10 classes, trained on the GPU.",
-      "highlights": [
-        "Trained with PyTorch + CUDA on a GTX 1650",
-        "50,000 training and 10,000 test images",
-        "Evaluated with scikit-learn metrics"
-      ],
-      "metric": "74.54% test accuracy",
-      "language": "Jupyter Notebook",
-      "tags": [
-        "PyTorch",
-        "CUDA",
-        "CNN"
-      ]
-    },
-    {
-      "name": "CineMatch",
-      "url": "https://github.com/fairuzfaiyaz/movie-recommendation-system",
-      "context": "Machine learning · MovieLens 100K",
-      "description": "Movie recommender with popularity, content and collaborative filtering.",
-      "highlights": [
-        "Cosine similarity over genres and user ratings",
-        "100,000 ratings from 943 users on 1,682 movies",
-        "Streamlit app for interactive recommendations"
-      ],
-      "metric": "13.5% lower MAE than baseline",
-      "language": "Jupyter Notebook",
-      "tags": [
-        "scikit-learn",
-        "pandas",
-        "Streamlit"
-      ]
-    },
-    {
-      "name": "Embassy Line Sim",
-      "url": "https://github.com/fairuzfaiyaz/Embassy-Consulate-Line-System",
-      "context": "C++ · Data structures",
-      "description": "Queue simulator for embassy visa processing with four service counters.",
-      "highlights": [
-        "Per-visa FIFO queues with typed tokens",
-        "Counters fall back to the longest waiting queue",
-        "Daily limits and an end-of-day report"
-      ],
-      "metric": "4 queues · 4 counters",
-      "language": "C++",
-      "tags": [
-        "C++17",
-        "Queues",
-        "Simulation"
-      ]
     }
   ],
   "links": [
     {
-      "label": "Instagram",
-      "handle": "@fairuzfaiyaz",
-      "url": "https://www.instagram.com/fairuzfaiyaz",
-      "icon": "instagram"
+      "label": "Portfolio",
+      "handle": "fairuzfaiyaz.vercel.app",
+      "url": "https://fairuzfaiyaz.vercel.app/",
+      "line": "globe"
     },
     {
       "label": "GitHub",
@@ -308,9 +348,21 @@
     },
     {
       "label": "Email",
-      "handle": "fairuzfaiyaz2002",
+      "handle": "fairuzfaiyaz2002@gmail.com",
       "url": "mailto:fairuzfaiyaz2002@gmail.com",
       "line": "mail"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@fairuzfaiyaz",
+      "url": "https://www.instagram.com/fairuzfaiyaz",
+      "icon": "instagram"
+    },
+    {
+      "label": "ORCID",
+      "handle": "0009-0004-3400-2378",
+      "url": "https://orcid.org/0009-0004-3400-2378",
+      "icon": "orcid"
     }
   ],
   "colors": {

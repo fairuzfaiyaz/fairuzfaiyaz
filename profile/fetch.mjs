@@ -138,6 +138,10 @@ async function main() {
     activity.push({ type: 'pr', repo: pr.repository.name, message: pr.title, date: pr.createdAt, state: pr.state });
   }
   activity.sort((a, b) => b.date.localeCompare(a.date));
+  // A merged PR and its commit usually share a title: keep only the PR.
+  const key = (a) => `${a.repo}|${a.message.replace(/\s*\(#\d+\)$/, '').replace(/^Merge pull request .*$/, '').toLowerCase()}`;
+  const prKeys = new Set(activity.filter((a) => a.type === 'pr').map(key));
+  const deduped = activity.filter((a) => a.type === 'pr' || !prKeys.has(key(a)));
 
   const cal = user.contributionsCollection.contributionCalendar;
   const days = cal.weeks.flatMap((w) =>
@@ -157,7 +161,7 @@ async function main() {
     },
     calendar: { total: cal.totalContributions, days },
     languages: [...languages.values()].sort((a, b) => b.bytes - a.bytes),
-    activity: activity.slice(0, 6),
+    activity: deduped.slice(0, 6),
   };
 
   fs.mkdirSync(path.join(HERE, 'data'), { recursive: true });

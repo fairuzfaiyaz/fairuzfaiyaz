@@ -147,6 +147,7 @@ const LINE = {
   terminal: 'M3 4h18v16H3zM7 9l3.5 3L7 15M12.5 15.5H17',
   linkedin: 'M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 10.5V17M8 7.2v.3M12 17v-6.5M12 13.5a2.8 2.8 0 0 1 5.6 0V17',
   mail: 'M3 5.5h18v13H3zM3.5 6.5l8.5 6.5 8.5-6.5',
+  globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9',
   cap: 'M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6',
   repo: 'M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6',
   pin: 'M12 21s-6.5-6.2-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.8-6.5 11-6.5 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
@@ -774,10 +775,10 @@ function educationCard(theme, mode) {
 }
 
 function linkCard(theme, mode, l) {
-  const c = new Card(`link-${l.label.toLowerCase()}-${mode}.svg`, 300, 88, theme, `${l.label}: ${l.handle}`);
+  const c = new Card(`link-${l.label.toLowerCase()}-${mode}.svg`, 400, 88, theme, `${l.label}: ${l.handle}`);
   c.add(`<rect class="${c.anim('pop', 0.1)}" x="18" y="18" width="52" height="52" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}"/>`);
   c.add(`<g class="${c.anim('pop', 0.25)}">${logo(l, 30, 30, 28, theme)}</g>`);
-  c.add(`<g class="${c.anim('rise', 0.35)}">${c.text(86, 42, l.label, { size: 20, weight: 700 })}${c.text(86, 66, truncate(l.handle, 17), { size: 16, fill: theme.secondary })}</g>`);
+  c.add(`<g class="${c.anim('rise', 0.35)}">${c.text(86, 42, l.label, { size: 20, weight: 700 })}${c.text(86, 66, truncate(l.handle, 30), { size: 16, fill: theme.secondary })}</g>`);
   return c;
 }
 
@@ -879,9 +880,9 @@ ${pairs(config.projects).map((pair, r) => `<p align="center">
   ${pair.map((p, i) => pic(`project-${r * 2 + i + 1}`, '49%', P(`project-${r * 2 + i + 1}`), p.url)).join('\n  ')}
 </p>`).join('\n')}
 
-<p align="center">
-  ${config.links.map((l) => pic(`link-${l.label.toLowerCase()}`, '23%', P(`link-${l.label.toLowerCase()}`), l.url)).join('\n  ')}
-</p>
+${config.links.reduce((rows, l, i) => (i % 3 ? rows[rows.length - 1].push(l) : rows.push([l]), rows), []).map((row) => `<p align="center">
+  ${row.map((l) => pic(`link-${l.label.toLowerCase()}`, '32%', P(`link-${l.label.toLowerCase()}`), l.url)).join('\n  ')}
+</p>`).join('\n')}
 
 <p align="center">
   ${pic('footer', '100%', P('footer'))}
