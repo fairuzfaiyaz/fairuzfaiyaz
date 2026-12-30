@@ -14,6 +14,18 @@
   },
   "about": [
     {
+      "message": "ship: ScamShield, checks messages and links for scams",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "ship: document tampering detector that runs in the browser",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "ship: crashgrid, a Rust database that crashes itself on purpose",
+      "date": "Dec 2026"
+    },
+    {
       "message": "ship: brain bleed detection on head CT, AUC 0.973",
       "date": "Dec 2026"
     },
@@ -72,6 +84,14 @@
       "icon": "javascript"
     },
     {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
       "name": "PHP",
       "icon": "php"
     },
@@ -88,6 +108,14 @@
       "icon": "react"
     },
     {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
       "name": "Vite",
       "icon": "vite"
     },
@@ -98,6 +126,14 @@
     {
       "name": "Flask",
       "icon": "flask"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
     },
     {
       "name": "MySQL",
@@ -178,6 +214,14 @@
     {
       "name": "Kaggle",
       "icon": "kaggle"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "n8n",
+      "icon": "n8n"
     }
   ],
   "projects": [
@@ -252,6 +296,112 @@
         "PyTorch",
         "CNN",
         "RSNA"
+      ]
+    },
+    {
+      "name": "Tampering Detector",
+      "url": "https://github.com/fairuzfaiyaz/document-tampering-detector",
+      "context": "Deep learning · Invoices and documents",
+      "description": "Looks at a picture of an invoice and marks the parts that were edited.",
+      "highlights": [
+        "Trained in PyTorch, runs in the browser with ONNX",
+        "Flags 6 of 50 clean pages by mistake",
+        "0.613 overlap with the real edits (Dice)"
+      ],
+      "metric": "118 of 150 edited pages caught",
+      "language": "Python",
+      "tags": [
+        "PyTorch",
+        "ONNX",
+        "OpenCV"
+      ]
+    },
+    {
+      "name": "ScamShield",
+      "url": "https://github.com/fairuzfaiyaz/scamshield",
+      "context": "Full stack · Web and AI",
+      "description": "Paste a suspicious text, email or link and see if it looks like a scam, and why.",
+      "highlights": [
+        "20 wording rules plus checks that never open links",
+        "Gemini gives a second opinion, only if you agree",
+        "Next.js site, FastAPI service, daily n8n update"
+      ],
+      "metric": "116 tests",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "FastAPI",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "AI Support Inbox Agent",
+      "url": "https://github.com/fairuzfaiyaz/ai-support-inbox-agent",
+      "context": "AI automation · Customer support",
+      "description": "Sorts support emails and drafts replies from the company’s own FAQ.",
+      "highlights": [
+        "12 of 12 tricky emails passed to a person",
+        "No reply goes out before a person approves it",
+        "Built as n8n workflows with Gemini and Gmail"
+      ],
+      "metric": "29 of 30 emails routed right",
+      "language": "n8n",
+      "tags": [
+        "Gemini",
+        "Gmail",
+        "Automation"
+      ]
+    },
+    {
+      "name": "crashgrid",
+      "url": "https://github.com/fairuzfaiyaz/crashgrid",
+      "context": "Databases · Systems programming",
+      "description": "A small database that cuts its own power at every moment and checks its data.",
+      "highlights": [
+        "B+ tree, checksums and a write-ahead log",
+        "Safety rules can be switched off to see data loss",
+        "No dependencies outside the standard library"
+      ],
+      "metric": "444 of 444 crashes survived",
+      "language": "Rust",
+      "tags": [
+        "B+ tree",
+        "WAL"
+      ]
+    },
+    {
+      "name": "Popin",
+      "url": "https://github.com/fairuzfaiyaz/popin",
+      "context": "Web · Real-time 3D",
+      "description": "Chat rooms that erase themselves, opened with a 4-digit number or a QR code.",
+      "highlights": [
+        "Messages, code and files up to 100 MB",
+        "No account needed",
+        "Gone 10 minutes after the last person leaves"
+      ],
+      "metric": "Live on Cloudflare",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Three.js",
+        "Hono"
+      ]
+    },
+    {
+      "name": "Don’t Meet Yourself",
+      "url": "https://github.com/fairuzfaiyaz/dont-meet-yourself",
+      "context": "Game development · Roblox",
+      "description": "Co-op horror game where copies of you walk the exact route you just took.",
+      "highlights": [
+        "Up to 4 players on one night shift",
+        "More copies of you after each of 3 tapes",
+        "7 curse cards make the next tape harder"
+      ],
+      "metric": "In development on Roblox",
+      "language": "Luau",
+      "tags": [
+        "Roblox Studio",
+        "Lune"
       ]
     },
     {
