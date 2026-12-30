@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 319 commits, 70 prs, 3 issues, 7 stars, 19 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 58%, JavaScript 10%, HTML 9%, CSS 6%, Other 17%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 359 commits, 73 prs, 3 issues, 7 stars, 22 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 52%, JavaScript 9%, HTML 8%, CSS 6%, Other 25%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="352 contributions in the last year. Current streak 6 days, longest streak 6 days (Dec 24 – Dec 29, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="406 contributions in the last year. Current streak 7 days, longest streak 7 days (Dec 24 – Dec 30, 2026)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in fairuzfaiyaz: Add medical imaging projects, portfolio and ORCID links, refresh abou… (Dec 29, 2026); pull request in echo-ejection-fraction: Add MIT license (Dec 28, 2026); pull request in bone-age: Add the MIT license (Dec 28, 2026); commit in brain-bleed-detection-ct: Add MIT license (Dec 28, 2026); commit in brain-bleed-detection-ct: Add results of the 4,000-patient training run (Dec 28, 2026); commit in echo-ejection-fraction: Add a demo app that predicts EF from an uploaded video (Dec 28, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: pull request in dont-meet-yourself: Show all the pictures in the README (Dec 30, 2026); commit in dont-meet-yourself: Add portfolio text and show the launch art in the README (#2) (Dec 30, 2026); pull request in dont-meet-yourself: Add portfolio text and show launch art in README (Dec 30, 2026); commit in crashgrid: Fix the wording for more than one commit (Dec 30, 2026); pull request in dont-meet-yourself: Add launch art and game description (Dec 30, 2026); commit in crashgrid: Add browser window with the crash grid, pages and tree (Dec 30, 2026)"></picture>
 </p>
 
 <p align="center">
