@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 384 commits, 74 prs, 3 issues, 7 stars, 25 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 394 commits, 74 prs, 3 issues, 7 stars, 25 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 50%, JavaScript 9%, HTML 8%, Python 8%, Other 25%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="441 contributions in the last year. Current streak 8 days, longest streak 8 days (Dec 24 – Dec 31, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="451 contributions in the last year. Current streak 8 days, longest streak 8 days (Dec 24 – Dec 31, 2026)."></picture>
 </p>
 
 <p align="center">
