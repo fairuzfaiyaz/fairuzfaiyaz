@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 394 commits, 74 prs, 3 issues, 7 stars, 25 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 50%, JavaScript 9%, HTML 8%, Python 8%, Other 25%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 406 commits, 74 prs, 3 issues, 7 stars, 27 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Jupyter Notebook 50%, JavaScript 9%, Python 9%, HTML 8%, Other 24%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="451 contributions in the last year. Current streak 8 days, longest streak 8 days (Dec 24 – Dec 31, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="468 contributions in the last year. Current streak 10 days, longest streak 10 days (Dec 24, 2026 – Jan 2, 2027)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in fairuzfaiyaz: Add six newer projects and eight tools to the profile (Dec 30, 2026); commit in scamshield: Add the study guide (Dec 30, 2026); commit in scamshield: Add portfolio README, case study, setup guide and n8n workflows (Dec 30, 2026); commit in ai-support-inbox-agent: Add how it works page and graphics (Dec 30, 2026); commit in scamshield: New black, blue and white design (Dec 30, 2026); commit in ai-support-inbox-agent: Clean up video preview picture (Dec 30, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Recent activity: commit in mars-terrain-segmentation: Prepare the full data (Jan 2, 2027); commit in mars-terrain-segmentation: Add an all-bedrock baseline (Jan 2, 2027); commit in mars-terrain-segmentation: Check the data (Jan 1, 2027); commit in mars-terrain-segmentation: Add data preparation, DeepLabV3+ training and expert-label scoring (Jan 1, 2027); commit in spacecraft-anomaly-detection: Pack predictions and memory so the demo starts right away (Jan 1, 2027); commit in spacecraft-anomaly-detection: Link the live demo (Jan 1, 2027)"></picture>
 </p>
 
 <p align="center">
